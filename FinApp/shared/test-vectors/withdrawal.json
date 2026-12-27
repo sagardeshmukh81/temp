@@ -1,0 +1,723 @@
+[
+  {
+    "name": "default annual",
+    "inputs": {
+      "monthlyRate": "effective",
+      "timing": "end",
+      "expenseStep": "annual",
+      "tax": {
+        "mode": "none",
+        "flatDrag": 0,
+        "taxRate": 0,
+        "allocations": []
+      },
+      "initialCorpus": 27000000,
+      "monthlyExpense": 80000,
+      "annualReturn": 8,
+      "inflation": 6,
+      "years": 35,
+      "mode": "annual"
+    },
+    "expected": {
+      "nominalEnding": "58439935.85",
+      "realEnding": "7603340.61",
+      "totalWithdrawals": "106977388.68",
+      "totalInterest": "138417324.53",
+      "peakCorpus": "64419846.31",
+      "modeledReturn": "8.00",
+      "crossoverYear": 30,
+      "depletionYear": null,
+      "depletionMonth": null,
+      "rows": [
+        {
+          "year": 1,
+          "ending": "28200000.00",
+          "realEnding": "26603773.58",
+          "interest": "2160000.00",
+          "actualWithdrawal": "960000.00"
+        },
+        {
+          "year": 10,
+          "ending": "40623264.49",
+          "realEnding": "22683818.71",
+          "interest": "3129271.43",
+          "actualWithdrawal": "1621899.80"
+        },
+        {
+          "year": 35,
+          "ending": "58439935.85",
+          "realEnding": "7603340.61",
+          "interest": "4844512.60",
+          "actualWithdrawal": "6960984.26"
+        }
+      ]
+    }
+  },
+  {
+    "name": "default monthly",
+    "inputs": {
+      "monthlyRate": "effective",
+      "timing": "end",
+      "expenseStep": "annual",
+      "tax": {
+        "mode": "none",
+        "flatDrag": 0,
+        "taxRate": 0,
+        "allocations": []
+      },
+      "initialCorpus": 27000000,
+      "monthlyExpense": 80000,
+      "annualReturn": 8,
+      "inflation": 6,
+      "years": 35,
+      "mode": "monthly"
+    },
+    "expected": {
+      "nominalEnding": "46118848.44",
+      "realEnding": "6000302.84",
+      "totalWithdrawals": "106977388.68",
+      "totalInterest": "126096237.12",
+      "peakCorpus": "58229069.63",
+      "modeledReturn": "8.00",
+      "crossoverYear": 28,
+      "depletionYear": null,
+      "depletionMonth": null,
+      "rows": [
+        {
+          "year": 1,
+          "ending": "28165289.08",
+          "realEnding": "26571027.44",
+          "interest": "2125289.08",
+          "actualWithdrawal": "960000.00"
+        },
+        {
+          "year": 10,
+          "ending": "39984449.43",
+          "realEnding": "22327107.72",
+          "interest": "3027652.38",
+          "actualWithdrawal": "1621899.80"
+        },
+        {
+          "year": 35,
+          "ending": "46118848.44",
+          "realEnding": "6000302.84",
+          "interest": "3698793.40",
+          "actualWithdrawal": "6960984.26"
+        }
+      ]
+    }
+  },
+  {
+    "name": "equal rates annual",
+    "inputs": {
+      "monthlyRate": "effective",
+      "timing": "end",
+      "expenseStep": "annual",
+      "tax": {
+        "mode": "none",
+        "flatDrag": 0,
+        "taxRate": 0,
+        "allocations": []
+      },
+      "initialCorpus": 10000000,
+      "monthlyExpense": 80000,
+      "annualReturn": 6,
+      "inflation": 6,
+      "years": 35,
+      "mode": "annual"
+    },
+    "expected": {
+      "nominalEnding": "0.00",
+      "realEnding": "0.00",
+      "totalWithdrawals": "14448708.88",
+      "totalInterest": "4448708.88",
+      "peakCorpus": "10000000.00",
+      "modeledReturn": "6.00",
+      "crossoverYear": 1,
+      "depletionYear": 12,
+      "depletionMonth": null,
+      "rows": [
+        {
+          "year": 1,
+          "ending": "9640000.00",
+          "realEnding": "9094339.62",
+          "interest": "600000.00",
+          "actualWithdrawal": "960000.00"
+        },
+        {
+          "year": 10,
+          "ending": "1689478.96",
+          "realEnding": "943396.23",
+          "interest": "187436.53",
+          "actualWithdrawal": "1621899.80"
+        },
+        {
+          "year": 35,
+          "ending": "0.00",
+          "realEnding": "0.00",
+          "interest": "0.00",
+          "actualWithdrawal": "0.00"
+        }
+      ]
+    }
+  },
+  {
+    "name": "equal rates monthly",
+    "inputs": {
+      "monthlyRate": "effective",
+      "timing": "end",
+      "expenseStep": "annual",
+      "tax": {
+        "mode": "none",
+        "flatDrag": 0,
+        "taxRate": 0,
+        "allocations": []
+      },
+      "initialCorpus": 10000000,
+      "monthlyExpense": 80000,
+      "annualReturn": 6,
+      "inflation": 6,
+      "years": 35,
+      "mode": "monthly"
+    },
+    "expected": {
+      "nominalEnding": "0.00",
+      "realEnding": "0.00",
+      "totalWithdrawals": "13932075.22",
+      "totalInterest": "3932075.22",
+      "peakCorpus": "10000000.00",
+      "modeledReturn": "6.00",
+      "crossoverYear": 1,
+      "depletionYear": 11,
+      "depletionMonth": 129,
+      "rows": [
+        {
+          "year": 1,
+          "ending": "9613877.73",
+          "realEnding": "9069695.97",
+          "interest": "573877.73",
+          "actualWithdrawal": "960000.00"
+        },
+        {
+          "year": 10,
+          "ending": "1248148.75",
+          "realEnding": "696959.74",
+          "interest": "120820.65",
+          "actualWithdrawal": "1621899.80"
+        },
+        {
+          "year": 35,
+          "ending": "0.00",
+          "realEnding": "0.00",
+          "interest": "0.00",
+          "actualWithdrawal": "0.00"
+        }
+      ]
+    }
+  },
+  {
+    "name": "monthly nominal start smooth",
+    "inputs": {
+      "monthlyRate": "nominal",
+      "timing": "start",
+      "expenseStep": "smooth",
+      "tax": {
+        "mode": "none",
+        "flatDrag": 0,
+        "taxRate": 0,
+        "allocations": []
+      },
+      "initialCorpus": 20000000,
+      "monthlyExpense": 100000,
+      "annualReturn": 9,
+      "inflation": 7,
+      "years": 40,
+      "mode": "monthly"
+    },
+    "expected": {
+      "nominalEnding": "0.00",
+      "realEnding": "0.00",
+      "totalWithdrawals": "54262922.55",
+      "totalInterest": "34262922.55",
+      "peakCorpus": "22926322.36",
+      "modeledReturn": "9.00",
+      "crossoverYear": 9,
+      "depletionYear": 21,
+      "depletionMonth": 249,
+      "rows": [
+        {
+          "year": 1,
+          "ending": "20576715.49",
+          "realEnding": "19230575.23",
+          "interest": "1814745.21",
+          "actualWithdrawal": "1238029.71"
+        },
+        {
+          "year": 10,
+          "ending": "22598339.40",
+          "realEnding": "11487849.84",
+          "interest": "2030086.71",
+          "actualWithdrawal": "2276067.13"
+        },
+        {
+          "year": 40,
+          "ending": "0.00",
+          "realEnding": "0.00",
+          "interest": "0.00",
+          "actualWithdrawal": "0.00"
+        }
+      ]
+    }
+  },
+  {
+    "name": "zero return zero inflation",
+    "inputs": {
+      "monthlyRate": "effective",
+      "timing": "end",
+      "expenseStep": "annual",
+      "tax": {
+        "mode": "none",
+        "flatDrag": 0,
+        "taxRate": 0,
+        "allocations": []
+      },
+      "initialCorpus": 10000000,
+      "monthlyExpense": 50000,
+      "annualReturn": 0,
+      "inflation": 0,
+      "years": 20,
+      "mode": "annual"
+    },
+    "expected": {
+      "nominalEnding": "0.00",
+      "realEnding": "0.00",
+      "totalWithdrawals": "10000000.00",
+      "totalInterest": "0.00",
+      "peakCorpus": "10000000.00",
+      "modeledReturn": "0.00",
+      "crossoverYear": 1,
+      "depletionYear": 17,
+      "depletionMonth": null,
+      "rows": [
+        {
+          "year": 1,
+          "ending": "9400000.00",
+          "realEnding": "9400000.00",
+          "interest": "0.00",
+          "actualWithdrawal": "600000.00"
+        },
+        {
+          "year": 10,
+          "ending": "4000000.00",
+          "realEnding": "4000000.00",
+          "interest": "0.00",
+          "actualWithdrawal": "600000.00"
+        },
+        {
+          "year": 20,
+          "ending": "0.00",
+          "realEnding": "0.00",
+          "interest": "0.00",
+          "actualWithdrawal": "0.00"
+        }
+      ]
+    }
+  },
+  {
+    "name": "zero return zero inflation monthly",
+    "inputs": {
+      "monthlyRate": "effective",
+      "timing": "end",
+      "expenseStep": "annual",
+      "tax": {
+        "mode": "none",
+        "flatDrag": 0,
+        "taxRate": 0,
+        "allocations": []
+      },
+      "initialCorpus": 10000000,
+      "monthlyExpense": 50000,
+      "annualReturn": 0,
+      "inflation": 0,
+      "years": 20,
+      "mode": "monthly"
+    },
+    "expected": {
+      "nominalEnding": "0.00",
+      "realEnding": "0.00",
+      "totalWithdrawals": "10000000.00",
+      "totalInterest": "0.00",
+      "peakCorpus": "10000000.00",
+      "modeledReturn": "0.00",
+      "crossoverYear": 1,
+      "depletionYear": 17,
+      "depletionMonth": 200,
+      "rows": [
+        {
+          "year": 1,
+          "ending": "9400000.00",
+          "realEnding": "9400000.00",
+          "interest": "0.00",
+          "actualWithdrawal": "600000.00"
+        },
+        {
+          "year": 10,
+          "ending": "4000000.00",
+          "realEnding": "4000000.00",
+          "interest": "0.00",
+          "actualWithdrawal": "600000.00"
+        },
+        {
+          "year": 20,
+          "ending": "0.00",
+          "realEnding": "0.00",
+          "interest": "0.00",
+          "actualWithdrawal": "0.00"
+        }
+      ]
+    }
+  },
+  {
+    "name": "equity tilt",
+    "inputs": {
+      "monthlyRate": "effective",
+      "timing": "end",
+      "expenseStep": "annual",
+      "tax": {
+        "mode": "none",
+        "flatDrag": 0,
+        "taxRate": 0,
+        "allocations": []
+      },
+      "initialCorpus": 27000000,
+      "monthlyExpense": 80000,
+      "annualReturn": 11,
+      "inflation": 6,
+      "years": 35,
+      "mode": "annual"
+    },
+    "expected": {
+      "nominalEnding": "448456704.43",
+      "realEnding": "58346557.43",
+      "totalWithdrawals": "106977388.68",
+      "totalInterest": "528434093.10",
+      "peakCorpus": "448456704.43",
+      "modeledReturn": "11.00",
+      "crossoverYear": null,
+      "depletionYear": null,
+      "depletionMonth": null,
+      "rows": [
+        {
+          "year": 1,
+          "ending": "29010000.00",
+          "realEnding": "27367924.53",
+          "interest": "2970000.00",
+          "actualWithdrawal": "960000.00"
+        },
+        {
+          "year": 10,
+          "ending": "56531759.46",
+          "realEnding": "31567039.22",
+          "interest": "5762975.24",
+          "actualWithdrawal": "1621899.80"
+        },
+        {
+          "year": 35,
+          "ending": "448456704.43",
+          "realEnding": "58346557.43",
+          "interest": "45131482.66",
+          "actualWithdrawal": "6960984.26"
+        }
+      ]
+    }
+  },
+  {
+    "name": "high inflation",
+    "inputs": {
+      "monthlyRate": "effective",
+      "timing": "end",
+      "expenseStep": "annual",
+      "tax": {
+        "mode": "none",
+        "flatDrag": 0,
+        "taxRate": 0,
+        "allocations": []
+      },
+      "initialCorpus": 27000000,
+      "monthlyExpense": 80000,
+      "annualReturn": 8,
+      "inflation": 7.5,
+      "years": 35,
+      "mode": "annual"
+    },
+    "expected": {
+      "nominalEnding": "0.00",
+      "realEnding": "0.00",
+      "totalWithdrawals": "123108521.29",
+      "totalInterest": "96108521.29",
+      "peakCorpus": "46595289.19",
+      "modeledReturn": "8.00",
+      "crossoverYear": 20,
+      "depletionYear": 33,
+      "depletionMonth": null,
+      "rows": [
+        {
+          "year": 1,
+          "ending": "28200000.00",
+          "realEnding": "26232558.14",
+          "interest": "2160000.00",
+          "actualWithdrawal": "960000.00"
+        },
+        {
+          "year": 10,
+          "ending": "39495435.39",
+          "realEnding": "19162945.44",
+          "interest": "3061924.78",
+          "actualWithdrawal": "1840549.12"
+        },
+        {
+          "year": 35,
+          "ending": "0.00",
+          "realEnding": "0.00",
+          "interest": "0.00",
+          "actualWithdrawal": "0.00"
+        }
+      ]
+    }
+  },
+  {
+    "name": "flat drag",
+    "inputs": {
+      "monthlyRate": "effective",
+      "timing": "end",
+      "expenseStep": "annual",
+      "tax": {
+        "mode": "flat_drag",
+        "flatDrag": 1,
+        "taxRate": 0,
+        "allocations": []
+      },
+      "initialCorpus": 27000000,
+      "monthlyExpense": 80000,
+      "annualReturn": 8,
+      "inflation": 6,
+      "years": 35,
+      "mode": "annual"
+    },
+    "expected": {
+      "nominalEnding": "1180209.62",
+      "realEnding": "153551.43",
+      "totalWithdrawals": "106977388.68",
+      "totalInterest": "81157598.30",
+      "peakCorpus": "40917152.28",
+      "modeledReturn": "7.00",
+      "crossoverYear": 20,
+      "depletionYear": null,
+      "depletionMonth": null,
+      "rows": [
+        {
+          "year": 1,
+          "ending": "27930000.00",
+          "realEnding": "26349056.60",
+          "interest": "1890000.00",
+          "actualWithdrawal": "960000.00"
+        },
+        {
+          "year": 10,
+          "ending": "36187935.22",
+          "realEnding": "20207154.01",
+          "interest": "2473540.61",
+          "actualWithdrawal": "1621899.80"
+        },
+        {
+          "year": 35,
+          "ending": "1180209.62",
+          "realEnding": "153551.43",
+          "interest": "532601.47",
+          "actualWithdrawal": "6960984.26"
+        }
+      ]
+    }
+  },
+  {
+    "name": "post tax monthly",
+    "inputs": {
+      "monthlyRate": "effective",
+      "timing": "end",
+      "expenseStep": "annual",
+      "tax": {
+        "mode": "post_tax",
+        "flatDrag": 0,
+        "taxRate": 20,
+        "allocations": []
+      },
+      "initialCorpus": 27000000,
+      "monthlyExpense": 80000,
+      "annualReturn": 10,
+      "inflation": 6,
+      "years": 35,
+      "mode": "monthly"
+    },
+    "expected": {
+      "nominalEnding": "46118848.44",
+      "realEnding": "6000302.84",
+      "totalWithdrawals": "106977388.68",
+      "totalInterest": "126096237.12",
+      "peakCorpus": "58229069.63",
+      "modeledReturn": "8.00",
+      "crossoverYear": 28,
+      "depletionYear": null,
+      "depletionMonth": null,
+      "rows": [
+        {
+          "year": 1,
+          "ending": "28165289.08",
+          "realEnding": "26571027.44",
+          "interest": "2125289.08",
+          "actualWithdrawal": "960000.00"
+        },
+        {
+          "year": 10,
+          "ending": "39984449.43",
+          "realEnding": "22327107.72",
+          "interest": "3027652.38",
+          "actualWithdrawal": "1621899.80"
+        },
+        {
+          "year": 35,
+          "ending": "46118848.44",
+          "realEnding": "6000302.84",
+          "interest": "3698793.40",
+          "actualWithdrawal": "6960984.26"
+        }
+      ]
+    }
+  },
+  {
+    "name": "asset class",
+    "inputs": {
+      "monthlyRate": "effective",
+      "timing": "end",
+      "expenseStep": "annual",
+      "tax": {
+        "mode": "asset_class",
+        "flatDrag": 0,
+        "taxRate": 0,
+        "allocations": [
+          {
+            "assetClass": "equity",
+            "weight": 50,
+            "grossReturn": 11,
+            "taxRate": 12.5
+          },
+          {
+            "assetClass": "debt",
+            "weight": 30,
+            "grossReturn": 7,
+            "taxRate": 30
+          },
+          {
+            "assetClass": "arbitrage",
+            "weight": 20,
+            "grossReturn": 7,
+            "taxRate": 20
+          }
+        ]
+      },
+      "initialCorpus": 27000000,
+      "monthlyExpense": 80000,
+      "annualReturn": 8,
+      "inflation": 6,
+      "years": 35,
+      "mode": "annual"
+    },
+    "expected": {
+      "nominalEnding": "21422171.05",
+      "realEnding": "2787136.24",
+      "totalWithdrawals": "106977388.68",
+      "totalInterest": "101399559.73",
+      "peakCorpus": "47245164.62",
+      "modeledReturn": "7.40",
+      "crossoverYear": 24,
+      "depletionYear": null,
+      "depletionMonth": null,
+      "rows": [
+        {
+          "year": 1,
+          "ending": "28038675.00",
+          "realEnding": "26451580.19",
+          "interest": "1998675.00",
+          "actualWithdrawal": "960000.00"
+        },
+        {
+          "year": 10,
+          "ending": "37925641.67",
+          "realEnding": "21177480.22",
+          "interest": "2725734.28",
+          "actualWithdrawal": "1621899.80"
+        },
+        {
+          "year": 35,
+          "ending": "21422171.05",
+          "realEnding": "2787136.24",
+          "interest": "1956251.55",
+          "actualWithdrawal": "6960984.26"
+        }
+      ]
+    }
+  },
+  {
+    "name": "near equal rates",
+    "inputs": {
+      "monthlyRate": "effective",
+      "timing": "end",
+      "expenseStep": "annual",
+      "tax": {
+        "mode": "none",
+        "flatDrag": 0,
+        "taxRate": 0,
+        "allocations": []
+      },
+      "initialCorpus": 15000000,
+      "monthlyExpense": 60000,
+      "annualReturn": 6.0000000001,
+      "inflation": 6,
+      "years": 30,
+      "mode": "annual"
+    },
+    "expected": {
+      "nominalEnding": "0.00",
+      "realEnding": "0.00",
+      "totalWithdrawals": "31458661.24",
+      "totalInterest": "16458661.24",
+      "peakCorpus": "15528466.61",
+      "modeledReturn": "6.00",
+      "crossoverYear": 6,
+      "depletionYear": 23,
+      "depletionMonth": null,
+      "rows": [
+        {
+          "year": 1,
+          "ending": "15180000.00",
+          "realEnding": "14320754.72",
+          "interest": "900000.00",
+          "actualWithdrawal": "720000.00"
+        },
+        {
+          "year": 10,
+          "ending": "14698466.94",
+          "realEnding": "8207547.17",
+          "interest": "900842.93",
+          "actualWithdrawal": "1216424.85"
+        },
+        {
+          "year": 30,
+          "ending": "0.00",
+          "realEnding": "0.00",
+          "interest": "0.00",
+          "actualWithdrawal": "0.00"
+        }
+      ]
+    }
+  }
+]

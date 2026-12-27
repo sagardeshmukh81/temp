@@ -1,0 +1,24 @@
+# Personal financial data - never commit
+data/
+*.db
+*.db-wal
+*.db-shm
+backups/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+
+# Node / build
+frontend/node_modules/
+frontend/dist/
+release/
+wheelhouse/
+
+# Editors / OS
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
